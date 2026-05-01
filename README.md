@@ -5,7 +5,7 @@ A futuristic dark theme for Neovim
 ### vim.pack
 ```lua
 vim.pack.add({"https://github.com/toombs-caeman/spacedust.nvim"})
-vim.cmd("colorscheme spacedust")
+vim.cmd.colorscheme("spacedust")
 ```
 ### [lazy.nvim](https://github.com/folke/lazy.nvim)
 
@@ -15,7 +15,7 @@ vim.cmd("colorscheme spacedust")
   lazy = false,
   priority = 1000,
   config = function()
-    vim.cmd("colorscheme spacedust")
+    vim.cmd.colorscheme("spacedust")
   end,
 }
 ```
@@ -26,10 +26,10 @@ vim.cmd("colorscheme spacedust")
 use({
   "toombs-caeman/spacedust.nvim",
   config = function()
-    vim.cmd("colorscheme spacedust")
+    vim.cmd.colorscheme("spacedust")
   end,
 })
 ```
 # 🤝🏻 Acknowledgements
 * Colors adapted from [spacedust-theme](https://github.com/hallski/spacedust-theme)
-* Theme structure based on [ymir](https://github.com/Ronxvier/ymir.nvim)
+* built using [lush.nvim](https://github.com/rktjmp/lush.nvim/tree/main)
